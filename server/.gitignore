@@ -1,0 +1,6 @@
+node_modules/
+# runtime working copy of the seed data
+.data/
+.env
+# leftovers of an interrupted atomic write
+data/*.tmp

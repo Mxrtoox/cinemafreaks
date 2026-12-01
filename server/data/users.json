@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "firstName": "admin",
+      "lastName": "admin",
+      "passwordHash": "scrypt$b0b95ecd13e801dd6e289f9437745abf$8b9309ce4f06e28f2b7a18b5af86bbcc44b4ca7f5cc96b2112cfe14a3ac3a3537de4fe84d5aa7fbb4a8cc797552d3fb3adc47315d5d202bc56bb71394c317e1b",
+      "isAdmin": true
+    },
+    {
+      "id": 2,
+      "username": "test",
+      "firstName": "test",
+      "lastName": "test",
+      "passwordHash": "scrypt$ecd7e050b2c523aa283cd0cae5fde7a3$04745aa6eb59256af97609de52b251794e04773042f49bbd15a609a6e73d085ddf42ae86d80f9a0851ffdf8f44e45695d895e0e9c4ab2968376f250ec74ff324",
+      "isAdmin": false
+    },
+    {
+      "id": 3,
+      "username": "kol",
+      "firstName": "Kol",
+      "lastName": "Kol",
+      "passwordHash": "scrypt$fdc1c8fabda0d6f5560e9171c621ee5f$ed8bfe3044a10a9fba053cdc4d64da33aa8875f12183a8e050dcfde994369427c40cfe39d8c6fb3ce474598ec3ddb1fd34e6846e1a84f442bec353bd40e7abb3",
+      "isAdmin": false
+    },
+    {
+      "id": 4,
+      "username": "test1",
+      "firstName": "test1",
+      "lastName": "test1",
+      "passwordHash": "scrypt$6461e9567830f924db1f9bf4ce60b2e7$0f0c2e4d451d025f0c93000aef2fd167d5d48951b61a5980b30d34c2da831d18bd9ce64848adad6305204ea01d1302b66bc8ae7dcc03f084ffa5efdc1a9122aa",
+      "isAdmin": false
+    }
+  ]
+}

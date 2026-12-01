@@ -1,0 +1,76 @@
+{
+  "movies": [
+    {
+      "movieId": 1,
+      "title": "Inception",
+      "releaseDate": "2010-07-23",
+      "director": "Christopher Nolan",
+      "imdbLink": "https://www.imdb.com/title/tt1375666/",
+      "imgSrc": "/assets/images/inception-poster.jpg",
+      "desc": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O."
+    },
+    {
+      "movieId": 2,
+      "title": "Fight Club",
+      "releaseDate": "1999-10-15",
+      "director": "David Fincher",
+      "imdbLink": "https://www.imdb.com/title/tt0137523/",
+      "imgSrc": "/assets/images/fight-club.jpg",
+      "desc": "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into something much, much more."
+    },
+    {
+      "movieId": 3,
+      "title": "The Shawshank Redemption",
+      "releaseDate": "1994-10-14",
+      "director": "Frank Darabont",
+      "imdbLink": "https://www.imdb.com/title/tt0111161/",
+      "imgSrc": "",
+      "desc": "A banker sentenced to life in Shawshank State Penitentiary forms an unlikely friendship with a fellow inmate and never gives up hope over two decades behind bars."
+    },
+    {
+      "movieId": 4,
+      "title": "The Godfather",
+      "releaseDate": "1972-03-24",
+      "director": "Francis Ford Coppola",
+      "imdbLink": "https://www.imdb.com/title/tt0068646/",
+      "imgSrc": "",
+      "desc": "The ageing patriarch of a New York crime dynasty hands control of his empire to his reluctant youngest son."
+    },
+    {
+      "movieId": 5,
+      "title": "Pulp Fiction",
+      "releaseDate": "1994-10-14",
+      "director": "Quentin Tarantino",
+      "imdbLink": "https://www.imdb.com/title/tt0110912/",
+      "imgSrc": "",
+      "desc": "The lives of two hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption in Los Angeles."
+    },
+    {
+      "movieId": 6,
+      "title": "The Matrix",
+      "releaseDate": "1999-03-31",
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "imdbLink": "https://www.imdb.com/title/tt0133093/",
+      "imgSrc": "",
+      "desc": "A hacker learns that the world he knows is a simulation and joins a rebellion against the machines that built it."
+    },
+    {
+      "movieId": 7,
+      "title": "The Dark Knight",
+      "releaseDate": "2008-07-18",
+      "director": "Christopher Nolan",
+      "imdbLink": "https://www.imdb.com/title/tt0468569/",
+      "imgSrc": "",
+      "desc": "Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos and forces him to question how far he is willing to go."
+    },
+    {
+      "movieId": 8,
+      "title": "Spirited Away",
+      "releaseDate": "2001-07-20",
+      "director": "Hayao Miyazaki",
+      "imdbLink": "https://www.imdb.com/title/tt0245429/",
+      "imgSrc": "",
+      "desc": "A ten-year-old girl wanders into a world of spirits and must work in a bathhouse for the gods to free her parents and find her way home."
+    }
+  ]
+}
